@@ -1,0 +1,722 @@
+.designportal .basic-heading1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #FFFFFF;
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-heading1 {
+    font-size: 2.4rem;
+    margin: 0;
+    padding: 0 15px 5px 15px;
+  }
+}
+
+/* 見出しデザイン - NEWSと2025年 新着情報一覧 */
+.basic-heading1--white {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 20px 0 10px 0;
+    color: #333333;
+    line-height: 1.2;
+}
+
+/* 「2025年 新着情報一覧」のスタイル */
+.basic-subheading {
+    display: block;
+    font-size: 0.4em;
+    color: #666666;
+    margin-top: 8px;
+    font-weight: normal;
+    line-height: 1.3;
+}
+
+.designportal .basic-heading2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin: 20px 0 10px 0;
+  color: #FFFFFF;
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-heading2 {
+    font-size: 2rem;
+    padding: 10px 0 10px 0;
+    margin: 0;
+  }
+}
+
+.designportal .basic-heading3 {
+  margin: 20px 0 0 0;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #FFFFFF;
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-heading3 {
+    font-size: 1.6rem;
+  }
+}
+
+.designportal .basic-text {
+  font-size: 1.2rem;
+  color: #FFFFFF;
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-text {
+    font-size: 1.6rem;
+  }
+}
+
+.designportal .basic-list-item {
+  font-size: 1.2rem;
+  color: #FFFFFF;
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-list-item {
+    font-size: 1.6rem;
+  }
+}
+
+.designportal .basic-app-name {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-app-name {
+    font-size: 1.6rem;
+    text-align: left;
+    margin-top: 0;
+    margin-left: 10px;
+  }
+}
+
+.designportal .basic-space-name {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #FFFFFF;
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-space-name {
+    font-size: 1.6rem;
+    text-align: left;
+    margin-top: 0;
+    margin-left: 10px;
+  }
+}
+
+.designportal-basic {
+  display: block;
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.designportal-basic h1, .designportal-basic h2, .designportal-basic h3, .designportal-basic ul, .designportal-basic ol, .designportal-basic p, .designportal-basic th, .designportal-basic td, .designportal-basic dl, .designportal-basic dt, .designportal-basic dd {
+  margin: 0;
+  padding: 0;
+}
+
+.designportal-basic ul {
+  list-style: disc;
+}
+
+.designportal-basic ol {
+  list-style: decimal;
+}
+
+.designportal {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url("https://dig-group.cybozu.com/k/api/record/download.do/-/N749_sugasugasiiaozora.jpg?app=204&field=5527489&detectType=true&record=35&row=2019002&id=325073&hash=430e85e3b8a7d38865fb8b58fa01df19c76a0748&revision=1&.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+@media screen and (max-width: 768px) {
+  .designportal {
+    background-attachment: scroll;
+    background-position: center center;
+  }
+}
+
+.designportal .basic-container {
+  width: 1080px;
+  margin: 0 auto;
+  padding: 20px 0 20px;
+}
+
+.designportal .basic-container:last-child {
+  padding-bottom: 40px;
+}
+
+@media screen and (max-width: 1160px) {
+  .designportal .basic-container {
+    width: 96vw;
+    margin: 0 2vw;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 0 5px 0;
+  }
+}
+
+.designportal .basic-appSet, .designportal .basic-spaceSet, .designportal {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.4);
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  justify-content: center;
+}
+
+.basic-dataSet {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  justify-content: center;
+}
+@media screen and (max-width: 768px) {
+  .designportal .basic-appSet, .designportal .basic-spaceSet, .designportal .basic-dataSet {
+    display: block;
+    box-shadow: none;
+    border-radius: 0;
+    padding: 0;
+  }
+}
+
+.designportal .basic-dataSet {
+  justify-content: normal;
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-dataSet {
+    padding: 15px 15px;
+  }
+}
+
+.designportal .basic-data {
+  display: block;
+  width: 100%;
+  list-style-type: none;
+  margin: 0 0 20px 0;
+}
+
+.designportal .basic-data-notifications {
+  margin: 0 0 10px 0;
+  text-align: left;
+}
+
+.designportal .basic-app {
+  display: block;
+  width: 168px;
+  margin: 20px;
+  list-style-type: none;
+}
+
+@media screen and (max-width: 1160px) {
+  .designportal .basic-app {
+    width: 16%;
+    margin: 2%;
+  }
+  .designportal .basic-app:first-child {
+    margin-left: 0;
+  }
+  .designportal .basic-app:last-child {
+    margin-right: 0;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-app {
+    width: auto;
+    margin: 0;
+    padding: 10px 15px;
+    border-bottom: solid 1px #dddddd;
+  }
+  .designportal .basic-app:last-child {
+    border-bottom: none;
+  }
+}
+
+.designportal .basic-app-link, .designportal .basic-space-link {
+  display: block;
+  text-decoration: none;
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-app-link, .designportal .basic-space-link {
+    display: flex;
+    align-items: center;
+  }
+}
+
+.designportal .basic-app-link:hover, .designportal .basic-space-link:hover, .designportal .basic-app-link:focus, .designportal .basic-space-link:focus {
+  text-decoration: underline;
+  color: #FFFFFF;
+}
+
+.designportal .basic-app-link:focus, .designportal .basic-space-link:focus {
+  outline: #3498db solid 1px;
+}
+
+.designportal .basic-app-icon {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto;
+  border-radius: 25px;
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-app-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    margin: 0;
+  }
+}
+
+.designportal .basic-app-icon-img {
+  display: block;
+  width: 70px;
+  height: 70px;
+  padding: 15px;
+  fill: #FFFFFF;
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-app-icon-img {
+    width: 30px;
+    height: 30px;
+    padding: 5px;
+  }
+}
+
+.designportal .basic-space {
+  display: block;
+  width: 220px;
+  margin: 20px;
+  list-style-type: none;
+}
+
+@media screen and (max-width: 1160px) {
+  .designportal .basic-space {
+    width: 46%;
+    margin: 1.9%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-space {
+    width: auto;
+    margin: 0;
+    padding: 10px 15px;
+    border-bottom: solid 1px #dddddd;
+  }
+  .designportal .basic-space:last-child {
+    border-bottom: none;
+  }
+}
+
+.designportal .basic-space-img-container {
+  width: 100%;
+  height: 100px;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+@media screen and (max-width: 1160px) {
+  .designportal .basic-space-img-container {
+    width: 100%;
+    height: 100px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-space-img-container {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+  }
+}
+
+.designportal .basic-space-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: transform 0.4s ease;
+}
+
+@media screen and (max-width: 768px) {
+  .designportal .basic-space-img {
+    display: block;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+  }
+}
+
+/* ホバー時に画像を拡大 */
+.designportal .basic-space-link:hover .basic-space-img {
+  transform: scale(1.05);
+}
+
+/* 新しいスペース画像 */
+.designportal .basic-space-img--project {
+  background-image: url(https://dig-group.cybozu.com/k/api/record/download.do/-/Anime-style_scene_featuring_a_young_woman_characte-1766039627916.png?app=204&field=5527489&detectType=true&record=36&row=2025177&id=326376&hash=3038fa0a4b593cea3ba9ca08868cf3fb3be5c5d8&revision=1&.png);
+}
+
+.designportal .basic-space-img--SPD {
+  background-image: url(https://dig-group.cybozu.com/k/api/record/download.do/-/An_anime-style_scene_featuring_a_young_male_engine-1766039838844.png?app=204&field=5527489&detectType=true&record=37&row=2025181&id=326377&hash=89dd1dc63e4435a8adf9ce740e30e1f6a9221f47&revision=1&.png);
+}
+
+.designportal .basic-space-img--accounting {
+  background-image: url(https://dig-group.cybozu.com/k/api/record/download.do/-/Anime-style_scene_of_a_young_female_accountant_wit-1766039956804.png?app=204&field=5527489&detectType=true&record=38&row=2025184&id=326378&hash=a8fb0cc0de845363a829cbec7a2f6442895abb44&revision=1&.png);
+}
+
+.designportal .basic-space-img--sharoshi {
+  background-image: url(https://dig-group.cybozu.com/k/api/record/download.do/-/sharoshi.png?app=204&field=5527489&detectType=true&record=39&row=2025197&id=326381&hash=1df6d6962dab1b1a98ad763e100829f49a349c63&revision=2&.png);
+}
+
+.designportal .basic-list {
+  margin: 18px 0 18px 30px;
+}
+
+.designportal .basic-app-icon--blue {
+  background: linear-gradient(180deg, #56CCF2 0%, #2F80ED 100%);
+}
+
+.designportal .basic-app-icon--pink {
+  background: linear-gradient(180deg, #FF6EA2 0%, #E71F00 100%);
+}
+
+.designportal .basic-app-icon--green {
+  background: linear-gradient(180deg, #6FCF97 0%, #219653 100%);
+}
+
+.designportal .basic-app-icon--purple {
+  background: linear-gradient(180deg, #D16EFF 0%, #5300BD 100%);
+}
+
+.designportal .basic-app-icon--orange {
+  background: linear-gradient(180deg, #F2C94C 0%, #EB5757 100%);
+}
+
+.designportal .basic-app-icon--line {
+  background: linear-gradient(180deg, #06C755 0%, #06C755 100%);
+}
+
+.designportal .basic-app-icon--black {
+  background: linear-gradient(180deg, #2a2a2a 0%, #000000 100%);
+}
+
+/* --- お知らせセクションの新デザイン --- */
+
+/* リストエリアのコンテナデザイン */
+.news-content-area {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    padding: 20px 60px; /* 左右の余白を２倍に（30px → 60px） */
+}
+
+/* お知らせ一覧 */
+.news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* 1行分（＝1レコード） */
+.news-item {
+  border-bottom: 3px solid #e0e0e0;
+  padding: 16px 0;
+}
+
+/* 最後の行だけ線を消す */
+.news-item:last-child {
+  border-bottom: none;
+}
+
+/* クリック領域 */
+.news-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #333333;
+  transition: background-color 0.2s;
+}
+
+/* ホバー時 */
+.news-link:hover {
+  background-color: rgba(175, 214, 255, 0.783);
+}
+
+/* 日付 */
+.news-date {
+  font-size: 14px;
+  color: #007aff;
+  margin-right: 12px;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+/* カテゴリーラベル */
+.news-category {
+  display: inline-block;
+  font-size: 12px;
+  color: #ffffff;
+  padding: 4px 12px;
+  border-radius: 12px;
+  margin-right: 10px;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+/* タグの色分け */
+.news-category--flow {
+  background-color: #1cf4a5; /* フロー：エメラルドグリーン */
+}
+
+.news-category--notice {
+  background-color: #04243d; /* お知らせ：赤 */
+}
+
+.news-category--app {
+  background-color: #3498db; /* アプリ：青 */
+}
+
+.news-category--other {
+  background-color: #95a5a6; /* その他：グレー */
+}
+
+/* NEWマーク */
+.news-new-badge {
+  display: inline-block;
+  font-size: 10px;
+  color: #ffffff;
+  background-color: #ff4757;
+  padding: 3px 8px;
+  border-radius: 3px;
+  margin-right: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  vertical-align: middle;
+}
+
+/* タイトル */
+.news-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333333;
+  flex: 1;
+}
+
+/* 「もっと見る」ボタンデザイン */
+.news-more-btn-container {
+    text-align: center;
+    padding: 15px 0;
+}
+
+.news-more-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #7e55c5;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 2px 5px rgba(85, 197, 197, 0.3);
+}
+
+.news-more-btn:hover {
+    background-color: #dbbad4;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(85, 197, 197, 0.4);
+}
+
+/* モバイル対応 */
+@media screen and (max-width: 768px) {
+  .news-content-area {
+    padding: 15px 20px;
+  }
+
+  .news-link {
+    flex-wrap: wrap;
+  }
+
+  .news-date {
+    font-size: 12px;
+    margin-right: 8px;
+  }
+
+  .news-category {
+    font-size: 11px;
+    padding: 3px 10px;
+    margin-right: 8px;
+  }
+
+  .news-new-badge {
+    font-size: 9px;
+    padding: 2px 6px;
+    margin-right: 8px;
+  }
+
+  .news-title {
+    font-size: 13px;
+    width: 100%;
+    margin-top: 8px;
+  }
+}
+
+/* ==========================================
+   ダッシュボードセクション - 提案5: 縦並びシンプル
+   ========================================== */
+
+.dashboard-vertical-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 各ダッシュボードアイテム */
+.dashboard-vertical-item {
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.dashboard-vertical-item:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* ダッシュボードヘッダー */
+.dashboard-vertical-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 28px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-bottom: 3px solid #5a67d8;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.vertical-icon {
+  font-size: 2rem;
+}
+
+.vertical-title {
+  margin: 0;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* 別タブで開くボタン */
+.vertical-link-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.vertical-link-btn:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+/* iframe ラッパー */
+.dashboard-iframe-wrapper {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%; /* 16:9 ワイドスクリーン */
+  background-color: #f5f5f5;
+}
+
+.dashboard-iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* モバイル対応 */
+@media screen and (max-width: 768px) {
+  .dashboard-vertical-container {
+    padding: 15px;
+    gap: 20px;
+  }
+  
+  .dashboard-vertical-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px 20px;
+  }
+  
+  .header-left {
+    width: 100%;
+    gap: 12px;
+  }
+  
+  .vertical-icon {
+    font-size: 1.6rem;
+  }
+  
+  .vertical-title {
+    font-size: 1.2rem;
+  }
+  
+  .vertical-link-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 20px;
+  }
+  
+  .dashboard-iframe-wrapper {
+    padding-bottom: 75%; /* モバイルは4:3 */
+  }
+}
